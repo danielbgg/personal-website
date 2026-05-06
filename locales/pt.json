@@ -1,0 +1,114 @@
+{
+  "nav": {
+    "about": "Sobre",
+    "skills": "Habilidades",
+    "experience": "Experiência",
+    "projects": "Projetos",
+    "whyMe": "Por que eu?",
+    "contact": "Contato"
+  },
+  "hero": {
+    "title": "Daniel B. G. Gonçalves",
+    "role": "Solutions Architect · Pre-Sales",
+    "description": "25+ anos em tecnologia. Especialista em arquitetura de dados, MongoDB e soluções em nuvem — traduzindo complexidade técnica em valor de negócio.",
+    "cta": "Ver Projetos",
+    "linkedin": "LinkedIn"
+  },
+  "about": {
+    "title": "Sobre Mim",
+    "body": "Sou um profissional de TI com mais de 25 anos de experiência, atuando atualmente como Solutions Architect na MongoDB. Ao longo da minha carreira passei por empresas como Red Hat, Antikytera e WSO2, onde atuei como CTO, manager e diretor de arquitetura — sempre na interseção entre tecnologia e negócio. Sou apaixonado por traduzir arquiteturas complexas em soluções claras para times técnicos e tomadores de decisão. Já fui speaker na JavaOne em 2004 e 2012.",
+    "tag1": "25+ anos de experiência",
+    "tag2": "Speaker — JavaOne 2004 & 2012",
+    "tag3": "São Paulo, Brasil"
+  },
+  "skills": {
+    "title": "Habilidades",
+    "categories": [
+      {
+        "name": "Arquitetura & Cloud",
+        "items": ["Solution Architecture", "Pre-Sales", "AWS", "Cloud-Native", "Enterprise Architecture"]
+      },
+      {
+        "name": "Dados & Banco de Dados",
+        "items": ["MongoDB", "MongoDB Atlas", "Data Modeling", "Aggregation Framework", "RDBMS Migration", "Time Series"]
+      },
+      {
+        "name": "Desenvolvimento",
+        "items": ["Python", "Java", "JavaScript / Node.js", "TypeScript", "REST APIs", "Docker"]
+      },
+      {
+        "name": "Integração & Middleware",
+        "items": ["Red Hat JBoss", "Apache Camel", "WSO2 Choreo", "Ballerina"]
+      },
+      {
+        "name": "Frameworks & Boas Práticas",
+        "items": ["ITIL v2", "COBIT v4.1", "Outbox Pattern", "RAG"]
+      },
+      {
+        "name": "Idiomas",
+        "items": ["Português (nativo)", "Inglês (avançado)", "Espanhol (básico)"]
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experiência",
+    "items": [
+      {
+        "company": "MongoDB",
+        "role": "Solutions Architect",
+        "period": "Out 2023 – Presente",
+        "description": "Atuação em pré-vendas, apresentações técnicas, provas de conceito e apoio ao time comercial na venda de soluções MongoDB Atlas."
+      },
+      {
+        "company": "WSO2",
+        "role": "Solutions Architect Director",
+        "period": "Abr 2022 – Set 2023",
+        "description": "Liderança técnica de pré-vendas na plataforma Choreo, integrações cloud-native, criação de demos e enablement técnico."
+      },
+      {
+        "company": "Antikytera e-Technologies",
+        "role": "CTO",
+        "period": "Mar 2020 – Abr 2022",
+        "description": "Direção técnica da empresa, definição de estratégia de produto, arquitetura de soluções e liderança de times de engenharia."
+      },
+      {
+        "company": "Red Hat",
+        "role": "Solutions Architect Manager",
+        "period": "Abr 2016 – Mar 2020",
+        "description": "Gestão de equipe de arquitetos de soluções, especialização em middleware JBoss e integração com Apache Camel. Red Hat Delivery Specialist."
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projetos",
+    "subtitle": "Repositórios selecionados do GitHub",
+    "viewAll": "Ver todos no GitHub",
+    "viewRepo": "Ver repositório"
+  },
+  "whyMe": {
+    "title": "Por que me Contratar?",
+    "items": [
+      {
+        "title": "Visão técnica + negócio",
+        "description": "Capacidade de dialogar com CTOs e CEOs com a mesma profundidade — do diagrama de arquitetura ao slide executivo."
+      },
+      {
+        "title": "25+ anos de experiência",
+        "description": "Histórico em empresas de referência global com passagem por CTO, Manager e Director — visão completa do ciclo de tecnologia."
+      },
+      {
+        "title": "Comunicação e presença",
+        "description": "Speaker na JavaOne em 2004 e 2012. Experiência comprovada em apresentações técnicas para audiências internacionais."
+      },
+      {
+        "title": "Perfil hands-on",
+        "description": "Não apenas apresenta — desenvolve. Projetos reais no GitHub demonstram domínio prático das tecnologias que arquiteta."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contato",
+    "description": "Quer conversar sobre uma oportunidade? Estou disponível pelo LinkedIn.",
+    "cta": "Entrar em contato"
+  }
+}
